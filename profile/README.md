@@ -89,9 +89,9 @@ GRECA-UFSM collaborates with researchers from Brazilian and international instit
 
 | Institution | Country | Examples of research connections |
 | --- | --- | --- |
-| [Federal University of Rio Grande do Sul (UFRGS)](https://www.ufrgs.br/) | Brazil | Information flow control, programmable networks, network management; Weverton Cordeiro |
+| [Federal University of Rio Grande do Sul (UFRGS)](https://www.ufrgs.br/) | Brazil | Information flow control, programmable networks, network management; Weverton Cordeiro, Alberto Egon Schaffer-Filho |
 | [Federal University of Health Sciences of Porto Alegre (UFCSPA)](https://www.ufcspa.edu.br/) | Brazil | Network and microservice security, information flow control; Muriel F. Franco |
-| [Federal University of Paraná (UFPR)](https://www.ufpr.br/) | Brazil | Network security and generative machine learning; Vinicius Fulber-Garcia |
+| [Federal University of Paraná (UFPR)](https://www.ufpr.br/) | Brazil | Network security and generative machine learning; Vinicius Fulber-Garcia, Elias Procópio Duarte Junior |
 | [University of Zurich (UZH)](https://www.uzh.ch/) | Switzerland | Machine learning for cybersecurity and DNS security; Burkhard Stiller |
 
 The group welcomes new academic collaborations, joint research projects, student exchanges, and co-supervision arrangements with researchers working on related topics.
