@@ -75,7 +75,9 @@ When discussing or building upon our research, please cite the corresponding ori
 
 ## Group Leader
 
-<img src="[profile/CarlosRaniery.jpg](https://github.com/GRECA-UFSM/.github/blob/main/profile/CarlosRaniery.jpg)" alt="Prof. Carlos Raniery Paula dos Santos, GRECA-UFSM research group leader" width="150" align="right" />
+<img src="CarlosRaniery.jpg"
+     width="180"
+     alt="Prof. Carlos Raniery Paula dos Santos, GRECA-UFSM Research Group Leader">
 
 ### Prof. Carlos Raniery Paula dos Santos, Ph.D.
 
