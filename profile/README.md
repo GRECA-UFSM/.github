@@ -75,7 +75,7 @@ When discussing or building upon our research, please cite the corresponding ori
 
 ## Group Leader
 
-<img src="https://iconiot.ic.unicamp.br/wp-content/uploads/2025/02/Carlos-Raniery-Paula-dos-Santos-150x150.jpg" alt="Prof. Carlos Raniery Paula dos Santos, GRECA-UFSM research group leader" width="150" align="right" />
+<img src="profile/CarlosRaniery.jpg" alt="Prof. Carlos Raniery Paula dos Santos, GRECA-UFSM research group leader" width="150" align="right" />
 
 ### Prof. Carlos Raniery Paula dos Santos, Ph.D.
 
